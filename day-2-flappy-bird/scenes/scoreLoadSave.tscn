@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://byifts3th7er3"]
+
+[ext_resource type="Script" uid="uid://b5xsnyj4j445j" path="res://scripts/scoreLoadSave.gd" id="1_absom"]
+
+[node name="ScoreLoadSave" type="Node2D" unique_id=1644687991]
+script = ExtResource("1_absom")
