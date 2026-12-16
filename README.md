@@ -1,0 +1,8 @@
+Hack Club Advent 2026
+___
+10 days before X-mas, one project / day
+
+___
+Day one : I wasn't aware of the event
+
+Day two : A X-mas themed flappy bird
