@@ -1,0 +1,28 @@
+P  JOB   NFC-business-card-PCB                                                  
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U1-FD-Pad4)                                          
+P  NNAMEM0001 unconnected-(U1-SCL-Pad3)                                         
+P  NNAMEM0002 unconnected-(U1-SDA-Pad5)                                         
+327M0000            U1    -4          A01X+052795Y-047087X0087Y0157R000 S2      
+327M0001            U1    -3          A01X+052559Y-047047X0157Y0087R000 S2      
+327M0002            U1    -5          A01X+053031Y-047047X0157Y0087R000 S2      
+327NET-(D1-A)       R1    -2          A01X+055246Y-046850X0315Y0374R000 S2      
+327NET-(D1-A)       D1    -2          A01X+055290Y-048031X0384Y0551R000 S2      
+327NET-(D1-K)       U1    -2          A01X+052559Y-046850X0157Y0087R000 S2      
+327NET-(D1-K)       D1    -1          A01X+054552Y-048031X0384Y0551R000 S2      
+327NET-(D1-K)       C1    -2          A01X+053169Y-048031X0354Y0374R000 S2      
+327NET-(U1-LA)      U1    -1          A01X+052559Y-046654X0157Y0087R000 S2      
+327NET-(U1-LA)      AE1   -1          A01X+053937Y-045276X0295Y0118R090 S2      
+317NET-(U1-LB)      VIA        MD0118PA00X+052756Y-043701X0236Y0000R000 S3      
+317NET-(U1-LB)      VIA        MD0118PA00X+052795Y-045512X0236Y0000R000 S3      
+327NET-(U1-LB)      U1    -8          A01X+052795Y-046614X0087Y0157R000 S2      
+317NET-(U1-LB)      AE1   -2    D0118PA00X+053437Y-043776X0318Y0318R180 S0      
+327NET-(U1-VCC)     U1    -6          A01X+053031Y-046850X0157Y0087R000 S2      
+327NET-(U1-VCC)     U1    -7          A01X+053031Y-046654X0157Y0087R000 S2      
+327NET-(U1-VCC)     R1    -1          A01X+054596Y-046850X0315Y0374R000 S2      
+327NET-(U1-VCC)     C1    -1          A01X+052559Y-048031X0354Y0374R000 S2      
+999                                                                             
