@@ -6,3 +6,6 @@ ___
 Day one : I wasn't aware of the event
 
 Day two : A X-mas themed flappy bird
+
+Day three : Design a PCB with NFC
+
