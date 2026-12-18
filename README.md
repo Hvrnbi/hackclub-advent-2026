@@ -9,3 +9,5 @@ Day two : A X-mas themed flappy bird
 
 Day three : Design a PCB with NFC
 
+Day four : A slack bot who says hello to newcomers
+
