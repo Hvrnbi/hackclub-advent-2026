@@ -1,14 +1,25 @@
 body {
     margin: 0;
-    background-color: #8bd893;
+    /* background-color: #8bd893; */
     min-height: 100vh;
     overflow: hidden;
+
+    background-color: #1d2761;
+    background-image: radial-gradient(circle, aliceblue 2px, transparent 3px), radial-gradient(circle, white 1px, transparent 2px);
+    background-size: 90px 90px, 50px 50px;
+    animation: snow 12s linear infinite;
+}
+
+@keyframes snow {
+    to {
+        background-position: 0 90px, 25px 85px;
+    }
 }
 
 .stage {
     position: relative;
-    width: 808px;
-    height: 408px;
+    width: 832px;
+    height: 492px;
     left: 50vw;
     top: 50vh;
     transform: translate(-50%, -50%);
@@ -17,8 +28,8 @@ body {
 .desk {
     position: relative;
     width: 800px;
-    height: 400px;
-    border: 4px solid #b42b2b;
+    height: 460px;
+    border: 16px solid #b42b2b;
     border-radius: 16px;
     background: #473b26;
     z-index: 1;
@@ -29,10 +40,15 @@ body {
     box-sizing: border-box;
     width: 360px;
     height: 180px;
-    border: 2px solid #368536;
+    border: 8px solid #368536;
     border-radius: 16px;
     background: #6d5b3c;
     z-index: 0;
+    text-align: center;
+    padding: 4px;
+    color: aliceblue;
+    font-weight: bold;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
 }
 
 .magnifying-glass {
@@ -66,7 +82,7 @@ body {
     position: absolute;
     width: 80px;
     height: 80px;
-    background-image: url("gift.png");
+    background-image: url("images/gift.png");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
@@ -92,17 +108,20 @@ body {
     left: 320px;
 }
 
-#list {
-    top: 160px;
-    left: 680px;
-}
-
 #song {
     top: 300px;
     left: 540px;
 }
 
-#website-drawer,
+#website-drawer {
+    top: 8px;
+    left: 50%;
+    width: 460px;
+    height: 440px;
+    margin-left: -230px;
+    visibility: hidden;
+}
+
 #map-drawer {
     top: 8px;
     left: 50%;
@@ -117,39 +136,53 @@ body {
     transition: transform 0.6s 0.4s;
 }
 
-.stage.open-website #website-drawer,
+.stage.open-website #website-drawer{
+    transform: translateY(-98%);
+    transition: transform 0.6s 0.4s;
+    visibility: visible;
+}
+
 .stage.open-map #map-drawer {
-    transform: translateY(-100%);
+    transform: translateY(-98%);
     transition: transform 0.6s 0.4s;
 }
 
 #drawing-drawer,
-#list-drawer,
 #song-drawer {
-    top: 208px;
+    top: 120px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 340px;
     margin-left: -230px;
 }
 
 .stage.open-drawing,
-.stage.open-list,
 .stage.open-song {
     transform: translate(-50%, -320px);
     transition: transform 0.6s 0.4s;
 }
 
-.stage.open-drawing #list-drawer,
-.stage.open-list #list-drawer,
+.stage.open-drawing #drawing-drawer,
 .stage.open-song #song-drawer {
-    transform: translateY(100%);
+    transform: translateY(98%);
     transition: transform 0.6s 0.4s;
 }
 
 .stage,
 .drawer {
     transition: transform 0.6s;
+}
+
+#drawing-drawer img {
+    display: block;
+    box-sizing: border-box;
+    max-width: 100%;
+    max-height: 160px;
+    margin: 0 auto;
+    padding: 8px 8px 26px;
+    background: #fff8ee;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    transform: rotate(-3deg);
 }
 
 

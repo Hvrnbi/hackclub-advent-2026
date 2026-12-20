@@ -32,6 +32,7 @@ document.onkeydown = function (event) {
         if (x === gift.offsetLeft && y === gift.offsetTop) {
             gift.classList.add("big");
             stage.classList.add("open-" + gift.id);
+            new Audio("drawer.wav").play();
         } else {
             gift.classList.remove("big");
         }
