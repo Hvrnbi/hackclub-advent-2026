@@ -12,3 +12,6 @@ Day three : Design a PCB with NFC
 Day four : A slack bot who says hello to newcomers
 
 Day five : A desk of memories (in web)
+
+Day six : A PCB with a LED chaser
+
