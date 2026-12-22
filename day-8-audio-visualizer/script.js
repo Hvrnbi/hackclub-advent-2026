@@ -18,6 +18,11 @@ let data; // frequency data
 
 // Functions
 function draw() { // define a function called 'draw'
+
+    // Resize the canva if the browser is resized (yes I did it during the dev)
+    canvas.width = window.screen.width;
+    canvas.height = window.screen.height;
+
     analyzer.getByteFrequencyData(data);
 
     ctx.clearRect(0, 0, canvas.width, canvas.height); // clear any other rectangles
@@ -26,7 +31,7 @@ function draw() { // define a function called 'draw'
 
     for (let i = 0; i < data.length; i++) { // loop through all frequencies in our data
         const height = data[i];
-        const imgHeight = imgWidth * 16 / 9;
+        const imgHeight = imgWidth * window.screen.width / window.screen.height;
 
         ctx.drawImage(
             snowman_body,
@@ -39,7 +44,7 @@ function draw() { // define a function called 'draw'
         ctx.drawImage(
             snowman_head,
             i * imgWidth,
-            canvas.height - imgHeight - height,
+            canvas.height - imgHeight - height * window.screen.height / 300,    // 300 rather than 255 so it stops before the top
             imgWidth - 1,
             imgWidth * 16 / 9
         ); // create one snowman body
