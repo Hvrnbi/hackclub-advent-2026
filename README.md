@@ -15,3 +15,4 @@ Day five : A desk of memories (in web)
 
 Day six : A PCB with a LED chaser
 
+Day eight : An audio visualizer
